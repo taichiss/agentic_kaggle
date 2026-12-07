@@ -1,0 +1,15 @@
+{
+  "parent_checkpoint": "data/derived/mist-formula-20261107/steps-18000/step-12000.pt",
+  "parent_seed": 20261107,
+  "new_seeds": [20261108, 20261109],
+  "steps": 12000,
+  "batch_size": 128,
+  "learning_rate": 0.0003,
+  "rank_weight": 0.5,
+  "formula_count": 3038,
+  "candidate_panel": "data/derived/model-comparison-20261107/common-panel.parquet",
+  "ensemble": "mean candidate Tanimoto scores before ranking",
+  "negative_downsampling": "one randomly sampled same-formula decoy per positive per update",
+  "negative_sampling_ablation": "sampled one decoy with independent RNG stream",
+  "evaluation": "fixed molecule-disjoint 1000-query panel and parent candidate lists"
+}

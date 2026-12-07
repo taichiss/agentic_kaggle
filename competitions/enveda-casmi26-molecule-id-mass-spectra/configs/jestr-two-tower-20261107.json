@@ -1,0 +1,22 @@
+{
+  "seed": 20261107,
+  "cache": "data/derived/saner-multipositive/cache-parallel",
+  "panel": "data/derived/model-comparison-20261107/common-panel.parquet",
+  "output": "data/derived/jestr-two-tower-20261107/full",
+  "max_peaks": 96,
+  "model": {
+    "fp_bits": 2048,
+    "bins": 2048,
+    "width": 512,
+    "embedding": 256
+  },
+  "batch_size": 128,
+  "hard_negatives": 8,
+  "temperature": 0.1,
+  "epochs": 10,
+  "steps_per_epoch": 600,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "validation_molecules": 256,
+  "validation_candidates": 128
+}

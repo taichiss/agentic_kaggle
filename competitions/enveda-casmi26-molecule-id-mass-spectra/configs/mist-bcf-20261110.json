@@ -1,0 +1,44 @@
+{
+  "experiment_id": "EXP-BCF-20261110",
+  "parent_notebook_sha256": "ef88fe151bf99fac82c8e3ad4b401d20aa0b6626880a7c3a8ed53a9022e0f938",
+  "parent": "busyaprime LB 0.477, exact frozen local snapshot",
+  "control_submission_ref": "58077626",
+  "control_public_lb": 0.479,
+  "A_checkpoint_sha256": "a63e61f2d1dc19df98f7acb5a65199e3c3377e56fcb4da1347553ff68db7f6bb",
+  "B_training": {
+    "source": "frozen A 0.479 trainer, only fp_bits and bit_counts length changed",
+    "seed": 20261107,
+    "steps": 12000,
+    "batch_size": 128,
+    "learning_rate": 0.0003,
+    "rank_weight": 0.5,
+    "width": 128,
+    "layers": 2,
+    "heads": 4,
+    "fp_bits": 4096,
+    "fp_radius": 2,
+    "max_spectrum_peaks": 96,
+    "formula_ppm": 20,
+    "max_formula_candidates_per_peak_and_loss": 3,
+    "formula_counts_source": "3038 original CHNO compositions reconstructed exactly from frozen A checkpoint",
+    "molecule_split": "same fixed molecule-disjoint train/validation split as A"
+  },
+  "C_official": {
+    "source_commit": "48e339be6535546c87ba4f6b81a0f787c2e4ac40",
+    "checkpoint": "mist_canopus_aug.ckpt",
+    "checkpoint_sha256": "9fc6e6764938caff0033996ebc87b76b4e8e31d5a0368df42fa732c9f91f3195",
+    "additional_CASMI_training": false,
+    "fingerprint": "official Morgan radius 2, 4096 bits, no chirality"
+  },
+  "F": "within-formula z-score of B and C candidate scores, including protected top1 in score standardization; 0.5 B + 0.5 C; no bitwise averaging; top1 excluded only from rank movement",
+  "reranking": {
+    "scope": "within original formula slots only",
+    "original_rank_weight": 0.75,
+    "model_rank_weight": 0.25,
+    "protect_top1": true,
+    "missing_group": "keep original ranking"
+  },
+  "validation_panel_sha256": "da870db0c4317b431ea482c416bd7ff4a5c0c8ccec6140e8641349c018bf20db",
+  "CANOPUS_real_training_overlap": "604 of 27575 validation structures; segregate in reports",
+  "CANOPUS_synthetic_training_overlap": "unverifiable from published compact feature cache"
+}

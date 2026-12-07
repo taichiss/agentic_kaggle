@@ -1,0 +1,16 @@
+{
+  "seed": 20261107,
+  "steps": 6000,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "random_negatives": 8,
+  "hard_negatives": 0,
+  "precise_raw_features": true,
+  "arms": {
+    "control": {"negative_scope": "global", "formula_features": false},
+    "idea1": {"negative_scope": "same-formula", "formula_features": false},
+    "idea3": {"negative_scope": "global", "formula_features": true}
+  },
+  "evaluation": "existing held-out 1000 molecules x 25 same-formula candidates",
+  "submission": "not requested"
+}

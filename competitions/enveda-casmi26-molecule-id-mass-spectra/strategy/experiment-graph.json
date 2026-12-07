@@ -1,0 +1,4887 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-casmi26-molecule-id-mass-spectra",
+  "source_sha256": {
+    "cv-results.jsonl": "3c4715ced664b2e36345a54f34cd321a22aaa35e58d4d13af7f8f323c447c086",
+    "lb-submissions.jsonl": "b2e85fd507fadfd8288b1633a76728dcb49da674537d239c851632d3e1f741f9",
+    "experiments.md": "4ecbfadba832b31b4aa3fc1f147fef83c5e1159a56d840930b33784e60bbaff0",
+    "experiment-provenance.jsonl": "b866cb24398812ea9b6fb0f9a80a045a951c4d64d7633c26bdacc80c70bf478a"
+  },
+  "summary": {
+    "experiments": 159,
+    "cv_rows": 271,
+    "submission_events": 219,
+    "unique_submissions": 83,
+    "scored_submissions": 80,
+    "explicit_lineage_edges": 2,
+    "comparison_edges": 6
+  },
+  "nodes": [
+    {
+      "id": "EXP-0001",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0002",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0003",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0004",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0005",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0006",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0007",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0007-all",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-examples-source-holdout-v1",
+          "metric": "MRR@25",
+          "value": 0.9450263993316624,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.9266666666666667,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "all-sources-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.09171722967082009,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57705731",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.155,
+          "kernel": "suzukitaichi/casmi26-metadata-all-ablation",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0007-baseline",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-examples-source-holdout-v1",
+          "metric": "MRR@25",
+          "value": 0.9450263993316624,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.9266666666666667,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "all-sources-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.09187957513344439,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57705400",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.155,
+          "kernel": "suzukitaichi/casmi26-metadata-ablation-baseline",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0007-ccs",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-examples-source-holdout-v1",
+          "metric": "MRR@25",
+          "value": 0.9450263993316624,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.9266666666666667,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "all-sources-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.09178520456248264,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57705725",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.155,
+          "kernel": "suzukitaichi/casmi26-metadata-ccs-ablation",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0007-rt",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-examples-source-holdout-v1",
+          "metric": "MRR@25",
+          "value": 0.9469976911976912,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.9266666666666667,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "all-sources-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.09168550595705147,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57705643",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.155,
+          "kernel": "suzukitaichi/casmi26-metadata-rt-ablation",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0007-solvent",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-examples-source-holdout-v1",
+          "metric": "MRR@25",
+          "value": 0.9450263993316624,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.9266666666666667,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "all-sources-molecule-9to1-v1",
+          "metric": "MRR@25",
+          "value": 0.0918759898852163,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57705753",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.156,
+          "kernel": "suzukitaichi/casmi26-metadata-solvent-ablation",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0008",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0009",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0010",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0010-metadata-isomer",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35741071428571425,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57827322",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.473,
+          "kernel": "suzukitaichi/casmi26-public-metadata-isomer",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0010-public-0477-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.3532440476190476,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "57827264",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-public-0477-control",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0011",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0011-control",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "57874311",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.155,
+          "kernel": "suzukitaichi/casmi26-exp0011-control",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0011-zenodo",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "57874340",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.155,
+          "kernel": "suzukitaichi/casmi26-exp0011-zenodo",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0012-hyp2-adduct-balanced",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "57980849",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-adduct-balanced-neural-aggregation",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0014-candidate-rescue",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "57981551",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-hyp3-candidate-rescue",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0015-reference-fragment-alignment",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "57981024",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-hyp4-enveda-fragment-alignment",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0016-solvent-only",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.3532440476190476,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58019482",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.476,
+          "kernel": "suzukitaichi/casmi26-solvent-only-top1-locked",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0017",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0017-allsrc-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "all-source-9to1-excl-np250-v1",
+          "metric": "MRR@25",
+          "value": 0.09108014036980203,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0017-fragment-formula",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35637896825396825,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-ektarr-known250-v1",
+          "metric": "MRR@25",
+          "value": 0.9449311612364244,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "all-source-9to1-excl-np250-v1",
+          "metric": "MRR@25",
+          "value": 0.09109778278255161,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58029361",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-fragment-top1-locked",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0017-np-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-ektarr-known250-v1",
+          "metric": "MRR@25",
+          "value": 0.9450263993316624,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0017-np-unprotected",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np-ektarr-known250-v1",
+          "metric": "MRR@25",
+          "value": 0.9389311612364244,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0018-main-fpnet",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "np499-fpnet-fixed-candidates-v1",
+          "metric": "MRR@25",
+          "value": 0.5187382852286033,
+          "comparison_kind": "holdout_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58059062",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.429,
+          "kernel": "suzukitaichi/casmi26-main-fpnet-final-kernel-20261106",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0019-jestr-two-tower",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.6258848382819974,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58063536",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.476,
+          "kernel": "suzukitaichi/casmi26-jestr-two-tower-rerank-20261107",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0020",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0020-mist-formula",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3011774986875794,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58064077",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mist-formula-rerank-20261107",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0021-trained-fragment",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.4318136151079891,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58063068",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.476,
+          "kernel": "suzukitaichi/casmi26-trained-fragment-rerank-20261107",
+          "kernel_version": 1
+        },
+        {
+          "ref": "58064043",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.476,
+          "kernel": "suzukitaichi/casmi26-trained-fragment-rerank-20261107",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0022",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0022-mist-random8",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3164470204648031,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58077692",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mist-random8-rerank-20261107",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0023",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0023-mist-random4-hard4",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3183481629728163,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58078049",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mist-random4-hard4-rerank-20261107",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0024",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0024-mist-random4-hard8",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.31887365913020144,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58078507",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mist-random4-hard8-rerank-20261107",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0025",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0025-mist-12k",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.39125450535562456,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.3557647907647908,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.49768925132452596,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58077626",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.479,
+          "kernel": "suzukitaichi/casmi26-mist-formula-12k-rerank-20261107",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0026-mist-18k",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.42244727407708427,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58077961",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.479,
+          "kernel": "suzukitaichi/casmi26-mist-formula-18k-rerank-20261107",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0027",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0027-mist-mona-pretrain-12k",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.5034819151774476,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58112257",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mist-mona-pretrain-12k-rerank-20261108",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0028",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0028-alex-0481-reproduction",
+      "documented": true,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "58114319",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.481,
+          "kernel": "suzukitaichi/casmi26-public-0481-reproduction",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0029",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0029-mist-all-public-pretrain-12k",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.5016337145760568,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0030",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0030-mist-all-public-finetune-50k",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.5679178504668257,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58121189",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-mist-allpublic-50k-rerank-20261108",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0031",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0031-0481-mist-leader",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35408126595626593,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-ektarr-known250-v1",
+          "metric": "MRR@25",
+          "value": 0.9445128427128427,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58122853",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.481,
+          "kernel": "suzukitaichi/casmi26-0481-mist-independent12k-leader",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0032",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0032-mist-full-official-12k",
+      "documented": true,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "58134273",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.479,
+          "kernel": "suzukitaichi/casmi26-mist-fulltrain-12k-rerank-20261109",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0033",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-0033-original-mist-leader",
+      "documented": true,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "58186963",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.481,
+          "kernel": "suzukitaichi/casmi26-0481-mist-original12k-leader",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261104-H1-ENSEMBLE",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "57981501",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.472,
+          "kernel": "suzukitaichi/casmi26-ensemble-exp20261104",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261109-independent",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261109-independent-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.2808555160363634,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261109-independent-idea1",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.310122594597002,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58164065",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-independent-idea1-rerank-20261109",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261109-independent-idea3",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.2728072755002584,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58168243",
+          "status": "SubmissionStatus.ERROR",
+          "public_score": null,
+          "kernel": "suzukitaichi/casmi26-independent-idea3-rerank-20261109",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261110-bcf",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261110-bcf-a",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.39125450535562456,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.3557647907647908,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.49768925132452596,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261110-bcf-b",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.4327679012033942,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35312545093795095,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58205324",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-bcf-b-20261110",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261110-bcf-c",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.4012033212705319,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35389926046176046,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58208249",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-bcf-c-20261110",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261110-bcf-f",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.4389926479196758,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.355515873015873,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58206790",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-bcf-f-20261110",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261116-mixup-m1",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3902801474706849,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35551975801975805,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5021361441450125,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58435231",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mixup-m1-rerank-20261116",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261116-mixup-m2",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3825272201080055,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35479090354090353,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.4948906521434852,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58434412",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.479,
+          "kernel": "suzukitaichi/casmi26-mixup-m2-rerank-20261116",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261116-mixup-m3",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3752125696709476,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.3530663780663781,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.49600127060766214,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58435174",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.479,
+          "kernel": "suzukitaichi/casmi26-mixup-m3-rerank-20261116",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g1-a-overlay",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35371496558996557,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58452727",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.457,
+          "kernel": "suzukitaichi/casmi26-ce-each-mist-a-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g1-each",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35030677655677656,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58452590",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.456,
+          "kernel": "suzukitaichi/casmi26-ce-analog-each-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g2-separate-only",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35220238095238093,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58453235",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.467,
+          "kernel": "suzukitaichi/casmi26-ce-generator-separate-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g3-mild",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.35220238095238093,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g4-a-overlay",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.3579617604617605,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g4-diverse",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.3553273809523809,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58453746",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.472,
+          "kernel": "suzukitaichi/casmi26-ce-generator-diverse-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g5-a-overlay",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.356017316017316,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58461399",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.47,
+          "kernel": "suzukitaichi/casmi26-ce-union-mist-a-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-ce-gen-g5-union",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "selective-known-structures-v1",
+          "metric": "MRR@25",
+          "value": 0.3532440476190476,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-mixup-a75m1",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.39225763256317875,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.3554964826839827,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.49876408236787484,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-mixup-m1-ce-strict",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.3959895091762309,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35308080808080805,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.49960428389924044,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58438798",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.479,
+          "kernel": "suzukitaichi/casmi26-mixup-m1strictshared-rerank-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261117-mixup-m1-weak-085095",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.39602947669771643,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.355252664002664,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np-examples-timstof-26-variable-candidates-v1",
+          "metric": "MRR@25",
+          "value": 0.5052864167995746,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5007882837790059,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58442939",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mixup-m1weak085095-rerank-20261117",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-a",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.47699339292144716,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.3570341810966811,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5404036434674554,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "np250-ektarr-parent-ranks-train-overlap",
+          "metric": "MRR@25",
+          "value": 0.9448017316017316,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np26-heldout-variable-candidates",
+          "metric": "MRR@25",
+          "value": 0.5896520146520146,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-5422-official-key-disjoint-20261118",
+          "metric": "MRR@25",
+          "value": 0.5405182157526642,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58506018",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-frag-0477-a-post-1118",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-a-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.39125450535562456,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35576479076479073,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.49768925132452596,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "np250-ektarr-parent-ranks-train-overlap",
+          "metric": "MRR@25",
+          "value": 0.9445128427128427,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np26-heldout-variable-candidates",
+          "metric": "MRR@25",
+          "value": 0.5446524966261808,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-5422-official-key-disjoint-20261118",
+          "metric": "MRR@25",
+          "value": 0.497780189678265,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-control492",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3502105013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "chemical-top5-492-80-oof-20261201",
+          "metric": "MRR@25",
+          "value": 0.3502105013042513,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-492-80-oof-20261201",
+          "metric": "Hit@5",
+          "value": 0.475,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-492-120-transfer-20261201",
+          "metric": "MRR@25",
+          "value": 0.41961601007924537,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-492-120-transfer-20261201",
+          "metric": "Hit@5",
+          "value": 0.5916666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58504885",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-network-control-smoke-20261118",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-m2",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.477245565979092,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.3568593559218559,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5390723698148481,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "np250-ektarr-parent-ranks-train-overlap",
+          "metric": "MRR@25",
+          "value": 0.9448017316017316,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np26-heldout-variable-candidates",
+          "metric": "MRR@25",
+          "value": 0.5896520146520146,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-5422-official-key-disjoint-20261118",
+          "metric": "MRR@25",
+          "value": 0.5391862055045281,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-m3",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.47419446164826634,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35605203823953824,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5387561253664925,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "np250-ektarr-parent-ranks-train-overlap",
+          "metric": "MRR@25",
+          "value": 0.9448017316017316,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np26-heldout-variable-candidates",
+          "metric": "MRR@25",
+          "value": 0.5928571428571427,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-5422-official-key-disjoint-20261118",
+          "metric": "MRR@25",
+          "value": 0.5388697860776875,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-post492",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3531001984126984,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58506400",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-frag-0492-strict-post-1118",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-pre492",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3533978174603175,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58506892",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-frag-0492-strict-pre-1118",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-strict",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.4811698640208672,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.357142094017094,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5408386091431268,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "np250-ektarr-parent-ranks-train-overlap",
+          "metric": "MRR@25",
+          "value": 0.9448017316017316,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np26-heldout-variable-candidates",
+          "metric": "MRR@25",
+          "value": 0.5896520146520146,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-5422-official-key-disjoint-20261118",
+          "metric": "MRR@25",
+          "value": 0.5409534220954376,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58505588",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.477,
+          "kernel": "suzukitaichi/casmi26-frag-0477-strict-post-1118",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261118-frag-weak",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "same-formula-1000-v1",
+          "metric": "MRR@25",
+          "value": 0.47803768989274137,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35605203823953824,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "natural-sources-5425-variable-candidates-posthoc-v1",
+          "metric": "MRR@25",
+          "value": 0.5399716448842833,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "np250-ektarr-parent-ranks-train-overlap",
+          "metric": "MRR@25",
+          "value": 0.9448017316017316,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "np26-heldout-variable-candidates",
+          "metric": "MRR@25",
+          "value": 0.5909340659340658,
+          "comparison_kind": "synthetic_diagnostic"
+        },
+        {
+          "split_id": "natural-5422-official-key-disjoint-20261118",
+          "metric": "MRR@25",
+          "value": 0.5400859781440865,
+          "comparison_kind": "synthetic_diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261119-0492-18k-post",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3535143849206349,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58544058",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-18k-post-1119",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261119-0492-a-physical",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35286327030812326,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58543002",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-a-physical-1119",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261119-0492-a-post",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3522233893557423,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58543027",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-a-post-1119",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261119-0492-a-pre",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3526202147525677,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58545066",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-a-pre-1119",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261119-0492-a-tables",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35231019491129784,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58543950",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-a-tables-1119",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-12k_bc-rrf45",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3484608781096784,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4119422929581598,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-12k_bc-z35",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3496482214680744,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.42167042448292447,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-12k_bc-z50",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35006984845220146,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.42113420144670144,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-18k-rrf45",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35495449505559795,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.41485061575135107,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-18k-z35",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35127565653300946,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4219907407407407,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-18k-z50",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3497561813186813,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.42202444546194545,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-18k_bc-rrf45",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3453885228333758,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.41381728225478226,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-18k_bc-z35",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3490713453213453,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.422614522417154,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-18k_bc-z50",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3476388888888889,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.42202444546194545,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-all",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.40246420246420245,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.45401393319156474,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58589158",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-all-1120",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-alt",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.4064605013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.44461601007924545,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58589150",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-alt-1120",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-fusion",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3490713453213453,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.422614522417154,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58589152",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-fusion-1120",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-margin02",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.4002105013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4487826767459121,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-margin05",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.38771050130425133,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.44044934341257874,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-mist_guard",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3689605013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.423782676745912,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-mix-rrf45",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3478645756548233,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4136046583705253,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-mix-z35",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.34969417735042735,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.42167042448292447,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-mix-z50",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.350625404007757,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4219146247271247,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-parent",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3502105013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.41961601007924537,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-pc-e004",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3517105013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4206160100792454,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-pc-raw",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35221050130425124,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4206160100792454,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-pc-rerank",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.35360335844710844,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4219644949277302,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-pre-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.3502105013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.41961601007924537,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-pre-full",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.40308920246420243,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.45401393319156474,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-rescue",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.4036033584471085,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.45113116159439687,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58589154",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-rescue-1120",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-selected-1plus3",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.4036033584471085,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.45113116159439687,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-selected-full",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.40246420246420245,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.45401393319156474,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-swap",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.4002105013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.4487826767459121,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "58589149",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.492,
+          "kernel": "suzukitaichi/casmi26-0492-swap-1120",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-top2",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.4064605013042513,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.44461601007924545,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261120-0492-top5",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "network492-80-metric-disjoint-v1",
+          "metric": "MRR@25",
+          "value": 0.39125216797091794,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "network492-zenodo120-20261120",
+          "metric": "MRR@25",
+          "value": 0.44086601007924536,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512",
+      "documented": true,
+      "cv": [],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-aprior_isomer",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "59157381",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.508,
+          "kernel": "suzukitaichi/casmi26-0512-aprior-isomer-1130",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-baseline_2add_modcos",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np38-real-one-step-parents-20261130",
+          "metric": "MRR@20",
+          "value": 0.6116670352351466,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-control",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "chemical-top5-512-80-fixed-20261201",
+          "metric": "MRR@25",
+          "value": 0.4392201548451548,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-fixed-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-oof-20261201",
+          "metric": "MRR@25",
+          "value": 0.4392201548451548,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-oof-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-120-transfer-20261201",
+          "metric": "MRR@25",
+          "value": 0.5467640692640693,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-120-transfer-20261201",
+          "metric": "Hit@5",
+          "value": 0.6416666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "MRR@25",
+          "value": 0.4392201548451548,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@1",
+          "value": 0.35,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "MRR@25",
+          "value": 0.5467640692640693,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@1",
+          "value": 0.4666666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@5",
+          "value": 0.6416666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59154480",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-0512-control-1130",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-ext_8add_entropy100",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np38-real-one-step-parents-20261130",
+          "metric": "MRR@20",
+          "value": 0.6448464912280701,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-ext_8add_hybrid50",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np38-real-one-step-parents-20261130",
+          "metric": "MRR@20",
+          "value": 0.6121839525283798,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-ext_8add_modcos",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "np38-real-one-step-parents-20261130",
+          "metric": "MRR@20",
+          "value": 0.6098030001474274,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261130-frontier-0512-vt_nb",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "59159294",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-0512-vt-nb-1130",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261201-0512-chemical-top5",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "chemical-top5-492-80-oof-20261201",
+          "metric": "MRR@25",
+          "value": 0.3520841882790412,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-492-80-oof-20261201",
+          "metric": "Hit@5",
+          "value": 0.5,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-492-120-transfer-20261201",
+          "metric": "MRR@25",
+          "value": 0.4525728680361033,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-492-120-transfer-20261201",
+          "metric": "Hit@5",
+          "value": 0.6666666666666666,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-fixed-20261201",
+          "metric": "MRR@25",
+          "value": 0.4353060134310134,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-fixed-20261201",
+          "metric": "Hit@5",
+          "value": 0.525,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-oof-20261201",
+          "metric": "MRR@25",
+          "value": 0.4397264194139193,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-80-oof-20261201",
+          "metric": "Hit@5",
+          "value": 0.525,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-120-transfer-20261201",
+          "metric": "MRR@25",
+          "value": 0.5578656528656528,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "chemical-top5-512-120-transfer-20261201",
+          "metric": "Hit@5",
+          "value": 0.675,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59184881",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.502,
+          "kernel": "suzukitaichi/casmi26-0512-chemical-top5-1201",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261201-0512-rule-guarded",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "MRR@25",
+          "value": 0.4454014735264735,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@1",
+          "value": 0.3625,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "MRR@25",
+          "value": 0.548843795093795,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@1",
+          "value": 0.4666666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@5",
+          "value": 0.6583333333333333,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261201-0512-rule-literal",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "MRR@25",
+          "value": 0.31600586913086914,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@1",
+          "value": 0.125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "MRR@25",
+          "value": 0.37493145743145745,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@1",
+          "value": 0.11666666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@5",
+          "value": 0.65,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261201-0512-rule-repeat",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "MRR@25",
+          "value": 0.44547015484515484,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@1",
+          "value": 0.3625,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "MRR@25",
+          "value": 0.535232683982684,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@1",
+          "value": 0.43333333333333335,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@5",
+          "value": 0.6583333333333333,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261201-0512-rule-rrf-slot2",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@1",
+          "value": 0.35,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@5",
+          "value": 0.525,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "MRR@25",
+          "value": 0.4353060134310134,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@1",
+          "value": 0.4666666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@5",
+          "value": 0.6916666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "MRR@25",
+          "value": 0.562028712028712,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261206-0512-3p2p-GLACIER-UltraMS-cosine-mean",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "59419529",
+          "status": "SubmissionStatus.PENDING",
+          "public_score": null,
+          "kernel": "suzukitaichi/casmi26-0512-ultra-cosine-1206",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-20261206-A-M1-5050",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "saved-0477-family-80-proxy",
+          "metric": "MRR@25",
+          "value": 0.35589871933621936,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59445131",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.478,
+          "kernel": "suzukitaichi/casmi26-mixup-a-m1-5050-rerank-20261116",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "partial",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": "saved-0477-family-80-proxy",
+      "seed": null,
+      "artifact_ref": "data/derived/mist-mixup-20261116/blend-A-M1/final.pt",
+      "artifact_sha256": "505b13491f9926a666c06e9f290c93d514ca778ab6bed1b39a3f097b4c057194"
+    },
+    {
+      "id": "EXP-casmi26-candidate-neg-downsample-20261206",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-frozen-candidate-evidence-hold120",
+          "metric": "MRR@25",
+          "value": 0.6067592592592592,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-mist-seed-average-20261206",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "mist-common-panel-molecule-disjoint-1000",
+          "metric": "MRR@25",
+          "value": 0.3802096871204729,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-pseudo-unknown-one-step",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "hold120-saved-pool-absent19",
+          "metric": "Generated exact structure recall",
+          "value": 0.0,
+          "comparison_kind": "diagnostic"
+        },
+        {
+          "split_id": "enveda-np-examples-protonated234",
+          "metric": "Generated exact structure recall",
+          "value": 0.021367521367521368,
+          "comparison_kind": "diagnostic"
+        }
+      ],
+      "submissions": [],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-v80seed-best-1206-run",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "v80-seed-hold120-20261206",
+          "metric": "MRR@25",
+          "value": 0.5560571564104173,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "v80-seed-dev80-20261206",
+          "metric": "MRR@25",
+          "value": 0.4476725357975358,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59462342",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.497,
+          "kernel": "suzukitaichi/casmi26-v80seed-best-1206-run",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-v80seed-resplit-1206-run",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "v80-seed-hold120-20261206",
+          "metric": "MRR@25",
+          "value": 0.5467984059016667,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "v80-seed-dev80-20261206",
+          "metric": "MRR@25",
+          "value": 0.42497502497502493,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59462758",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.503,
+          "kernel": "suzukitaichi/casmi26-v80seed-resplit-1206-run",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-v80seed-sampling-1206-run",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "v80-seed-hold120-20261206",
+          "metric": "MRR@25",
+          "value": 0.5393971035003644,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "v80-seed-dev80-20261206",
+          "metric": "MRR@25",
+          "value": 0.42754365426240426,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59472233",
+          "status": "SubmissionStatus.PENDING",
+          "public_score": null,
+          "kernel": "suzukitaichi/casmi26-v80seed-sampling-1206-run",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-branch-veto",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.44547015484515484,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5550974025974026,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59229925",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.508,
+          "kernel": "suzukitaichi/casmi26-vtnb-branch-veto",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-derivative-tail",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5550974025974026,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59391171",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-vtnb-derivative-tail",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-model-exception",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.44547015484515484,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5550974025974026,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59277312",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.508,
+          "kernel": "suzukitaichi/casmi26-vtnb-model-exception",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-model-gate",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.4392201548451548,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5550974025974026,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59277441",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-vtnb-model-gate",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-p3-r1-1201",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "59190716",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.496,
+          "kernel": "suzukitaichi/casmi26-vtnb-p3-r1-1201",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-p3-r5-1201",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "59190697",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.495,
+          "kernel": "suzukitaichi/casmi26-vtnb-p3-r5-1201",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-p5-r1-1201",
+      "documented": false,
+      "cv": [],
+      "submissions": [
+        {
+          "ref": "59191815",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-vtnb-p5-r1-1201",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-pathway-veto",
+      "documented": false,
+      "cv": [
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "MRR@25",
+          "value": 0.4423451548451548,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@1",
+          "value": 0.3625,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-dev80-20261201",
+          "metric": "Hit@5",
+          "value": 0.5125,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "MRR@25",
+          "value": 0.5781132756132756,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@1",
+          "value": 0.5166666666666667,
+          "comparison_kind": "fixed_candidate_panel"
+        },
+        {
+          "split_id": "rank1-diagnostic-0512-hold120-20261201",
+          "metric": "Hit@5",
+          "value": 0.65,
+          "comparison_kind": "fixed_candidate_panel"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59210981",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.501,
+          "kernel": "suzukitaichi/casmi26-vtnb-pathway-veto",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-pubchem-rank15",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.450605505197417,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5592153944911298,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59354485",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.511,
+          "kernel": "suzukitaichi/casmi26-vtnb-pubchem-rank15",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-pubchem-tail-five",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.4454322172392825,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5573897358679967,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59324284",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-vtnb-pubchem-tail-five",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-repeat",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.43297015484515483,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5675974025974025,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59252285",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.496,
+          "kernel": "suzukitaichi/casmi26-vtnb-repeat",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-repeat-branch",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.4392201548451548,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5550974025974026,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59253717",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.512,
+          "kernel": "suzukitaichi/casmi26-vtnb-repeat-branch",
+          "kernel_version": 1
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    },
+    {
+      "id": "EXP-casmi26-vtnb-repeat-floor",
+      "documented": true,
+      "cv": [
+        {
+          "split_id": "0512-parent-replay-dev80",
+          "metric": "MRR@25",
+          "value": 0.43297015484515483,
+          "comparison_kind": "approximate"
+        },
+        {
+          "split_id": "0512-parent-replay-hold120",
+          "metric": "MRR@25",
+          "value": 0.5613474025974026,
+          "comparison_kind": "approximate"
+        }
+      ],
+      "submissions": [
+        {
+          "ref": "59255203",
+          "status": "SubmissionStatus.COMPLETE",
+          "public_score": 0.504,
+          "kernel": "suzukitaichi/casmi26-vtnb-repeat-floor",
+          "kernel_version": 2
+        }
+      ],
+      "reproducibility": "unknown",
+      "source_commit": null,
+      "config_path": null,
+      "config_sha256": null,
+      "data_version": null,
+      "split_id": null,
+      "seed": null,
+      "artifact_ref": null,
+      "artifact_sha256": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "EXP-0025-mist-12k",
+      "to": "EXP-20261117-mixup-a75m1",
+      "kind": "compared_to",
+      "evidence": [
+        "strategy/cv-results.jsonl:65",
+        "strategy/cv-results.jsonl:66",
+        "strategy/cv-results.jsonl:67"
+      ]
+    },
+    {
+      "from": "EXP-0025-mist-12k",
+      "to": "EXP-20261117-mixup-m1-ce-strict",
+      "kind": "compared_to",
+      "evidence": [
+        "strategy/cv-results.jsonl:68",
+        "strategy/cv-results.jsonl:69",
+        "strategy/cv-results.jsonl:70"
+      ]
+    },
+    {
+      "from": "EXP-0025-mist-12k",
+      "to": "EXP-20261206-A-M1-5050",
+      "kind": "derived_from",
+      "evidence": [
+        "strategy/experiments.md: A＋M1 50:50 重み平均（2026-12-06）"
+      ]
+    },
+    {
+      "from": "EXP-20261110-bcf-a",
+      "to": "EXP-20261116-mixup-m1",
+      "kind": "compared_to",
+      "evidence": [
+        "strategy/cv-results.jsonl:49",
+        "strategy/cv-results.jsonl:50"
+      ]
+    },
+    {
+      "from": "EXP-20261110-bcf-a",
+      "to": "EXP-20261116-mixup-m2",
+      "kind": "compared_to",
+      "evidence": [
+        "strategy/cv-results.jsonl:51",
+        "strategy/cv-results.jsonl:52"
+      ]
+    },
+    {
+      "from": "EXP-20261110-bcf-a",
+      "to": "EXP-20261116-mixup-m3",
+      "kind": "compared_to",
+      "evidence": [
+        "strategy/cv-results.jsonl:53",
+        "strategy/cv-results.jsonl:54"
+      ]
+    },
+    {
+      "from": "EXP-20261110-bcf-a",
+      "to": "EXP-20261117-mixup-m1-weak-085095",
+      "kind": "compared_to",
+      "evidence": [
+        "strategy/cv-results.jsonl:56",
+        "strategy/cv-results.jsonl:57",
+        "strategy/cv-results.jsonl:58"
+      ]
+    },
+    {
+      "from": "EXP-20261116-mixup-m1",
+      "to": "EXP-20261206-A-M1-5050",
+      "kind": "derived_from",
+      "evidence": [
+        "strategy/experiments.md: A＋M1 50:50 重み平均（2026-12-06）"
+      ]
+    }
+  ]
+}

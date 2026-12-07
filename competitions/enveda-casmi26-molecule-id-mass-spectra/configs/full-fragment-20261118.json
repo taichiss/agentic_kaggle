@@ -1,0 +1,41 @@
+{
+  "seed": 20261118,
+  "bootstrap": 2000,
+  "tolerance_da": 0.005,
+  "physical_weights": [
+    1,
+    0.6
+  ],
+  "h_shifts": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "fragment_z_weight": 0.2,
+  "mix_z_weights": [
+    0.75,
+    0.25
+  ],
+  "within_formula_rrf": 0.25,
+  "locked_top1": true,
+  "explicit_motif_weight": 1,
+  "reference_motif_weight": 0.35,
+  "reference_sha256": "de5c9b3b4a1fe57392dc96990a522b2d680a6a3eee8e0fd0603ee3d08f1e9bcf",
+  "panels": {
+    "fixed1000": "same-formula-1000-v1",
+    "parent80": "saved-0477-family-80-proxy",
+    "natural": "natural-sources-5425-variable-candidates-posthoc-v1",
+    "np250": "np250-ektarr-parent-ranks-train-overlap",
+    "np26": "np26-heldout-variable-candidates"
+  },
+  "public_network_parent": {
+    "V8": "MASS",
+    "lambda": 0.35,
+    "ExtLib_tau": 0.8,
+    "ExtLib_library_max_gate": 0.9
+  },
+  "revision": "c40e39e + working-tree files in SHA256SUMS"
+}
