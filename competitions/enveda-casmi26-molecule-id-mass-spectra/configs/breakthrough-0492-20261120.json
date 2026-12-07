@@ -1,0 +1,56 @@
+{
+  "seed": 20261120,
+  "bootstrap_draws": 10000,
+  "lib_guard": 0.85,
+  "parent_notebook_sha256": "75fdf3f700b65d880952292755d713035f04d65a4431f98b022fb6bef652671e",
+  "panel": {
+    "seed": 20261120,
+    "molecules": 120,
+    "spectra": 228,
+    "overlap": {
+      "train": 0,
+      "parent80": 0,
+      "mist_train": 0
+    },
+    "source_sha256": "e4194197a785dccfc2c80abb7d31116444f26194b6512b885a66ccdbd837c669",
+    "test_sha256": "2110949b2ad3574a7ac1215a2f6e8ce6acb990f7172010bde5ca59c093977f0a",
+    "split_sha256": "178e58d9ac5124f7d1138029cb2bbc36630f7d18777aa8c86a54c98dea3a3072",
+    "train_keys": 274195,
+    "single_ce": 118,
+    "eligible": 351,
+    "adducts": {
+      "[M+H]+": 208,
+      "[M-H]-": 20
+    }
+  },
+  "selected": {
+    "swap": {
+      "swap": "margin02"
+    },
+    "alt": {
+      "swap": "top2"
+    },
+    "fusion": {
+      "model": "18k_bc",
+      "rule": "z35"
+    },
+    "rescue": {
+      "swap": "margin02",
+      "rescue": "rerank"
+    },
+    "all": {
+      "swap": "margin02",
+      "model": "18k_bc",
+      "rule": "z35",
+      "rescue": "rerank"
+    }
+  },
+  "bootstrap_unit": "metric_key",
+  "stage": "after ExtLib",
+  "source_sha256": {
+    "breakthrough_overlay.py": "beada020072a15c298b51869a086b141bb28582fbb42a92fd9f00ce4ad9376b8",
+    "evaluate_breakthrough.py": "151cdb8f20da3546b950e4a98fc26629da59f0b419452cecc20052b750347518",
+    "select_breakthrough.py": "c39fe9619eac7646f4099982524698269cd12c433b363657d7f6b0a991c7efbf",
+    "build_breakthrough_panel.py": "742c7f9ff0a29c661debdb449a2223f6b230f1a426f152b70b11e4ff8e71b3cd"
+  }
+}

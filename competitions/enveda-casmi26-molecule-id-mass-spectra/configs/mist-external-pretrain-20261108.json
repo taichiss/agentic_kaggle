@@ -1,0 +1,10 @@
+{
+  "seed": 20261023,
+  "fp_bits": 2048,
+  "max_peaks": 96,
+  "min_peaks": 3,
+  "val_fraction": 0.1,
+  "work": "data/derived/mist-external-20261108/combined-cache",
+  "train_path": "data/input/train.parquet",
+  "external_paths": ["data/derived/mist-external-20261108/mona-experimental.parquet"]
+}

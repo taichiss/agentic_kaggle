@@ -1,0 +1,54 @@
+{
+  "experiment_family": "MIST same-formula hard-negative mining",
+  "source_commit_base": "4b1d7391bfec8fcbb8deaa372af685d07bdfe7bb",
+  "raw_train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "cache_molecules_sha256": "3f62c06e07bdc8767c4344a3849ea25440db6b8dd99e098312e6bee197fc9a54",
+  "precise_mzs_sha256": "68532c7f4b724175e08b2f3f49ec8ed1262907a6b5f6c85ba5583fdb213e192a",
+  "formula_csv_sha256": "9ce4b68a4dd7a6dc26ead3f79261f013838626c01339ec82082a0511447faa10",
+  "panel_sha256": "da870db0c4317b431ea482c416bd7ff4a5c0c8ccec6140e8641349c018bf20db",
+  "split": "existing Saner molecule-disjoint train/validation split",
+  "seed": 20261107,
+  "steps": 6000,
+  "batch_size": 128,
+  "learning_rate": 0.0003,
+  "rank_weight": 0.5,
+  "width": 128,
+  "layers": 2,
+  "hard_candidate_pool_size": 32,
+  "sampling": "train-only same-formula molecules; unique tautomer-canonical InChIKey14 structure keys; no replacement",
+  "shortage_policy": "use available unique same-formula negatives, without a different-formula fallback; BCE only if none",
+  "query_stream": "query and augmentation RNG independent of candidate RNG, so all arms see the same query sequence",
+  "primary_contrast": "random8 versus random4-hard4: eight total negatives in both arms",
+  "exploratory_contrast": "random4-hard8 also changes the total negative count from eight to twelve",
+  "arms": [
+    {
+      "experiment_id": "EXP-0022-mist-random8",
+      "random_negatives": 8,
+      "hard_negatives": 0,
+      "hard_pool": 0,
+      "output": "data/derived/mist-hard-negative-20261107/random8"
+    },
+    {
+      "experiment_id": "EXP-0023-mist-random4-hard4",
+      "random_negatives": 4,
+      "hard_negatives": 4,
+      "hard_pool": 32,
+      "output": "data/derived/mist-hard-negative-20261107/random4-hard4"
+    },
+    {
+      "experiment_id": "EXP-0024-mist-random4-hard8",
+      "random_negatives": 4,
+      "hard_negatives": 8,
+      "hard_pool": 32,
+      "output": "data/derived/mist-hard-negative-20261107/random4-hard8"
+    }
+  ],
+  "submission_overlay": {
+    "parent": "Public LB 0.477 control notebook",
+    "model_name": "mist",
+    "weight": 0.25,
+    "protect_top_n": 1,
+    "within_formula": true,
+    "control_csv_sha256": "39309f6c46d25e9c934dad8871d211ad8afebda07f4441c596714cbe7b6fd9b2"
+  }
+}

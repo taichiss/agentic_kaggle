@@ -1,0 +1,27 @@
+{
+  "experiment_id": "EXP-0032-mist-full-official-12k",
+  "baseline_experiment_id": "EXP-0025-mist-12k",
+  "purpose": "Train the same MIST architecture for 12000 updates on all accepted official train molecules, including the former fixed validation identities, then compare via the same 0.477 parent and same-formula RRF.",
+  "input_train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "source_fixed_split_sha256": "0b4efc9410f7cc1d66ccbd37d3a90b4c3f83fade74a12a9e63434291d9582c04",
+  "cache_molecules_sha256": "cf09a7020f6beb1ab7543c789c24713a3f4f7c42dfaf38b9a78d9fe555433f54",
+  "cache_spectra_sha256": "7b89f912a70b3a3980bd394a4f2e086f65cab2ab8077a516a80fe66b2a2eee91",
+  "train_molecules": 273833,
+  "train_spectra": 2430328,
+  "added_validation_molecules": 27575,
+  "added_validation_spectra": 241753,
+  "seed": 20261107,
+  "steps": 12000,
+  "batch_size": 128,
+  "learning_rate": 0.0003,
+  "negative_mode": "legacy",
+  "model_width": 128,
+  "model_layers": 2,
+  "skip_local_evaluation": true,
+  "submission": {
+    "parent_notebook_sha256": "ef88fe151bf99fac82c8e3ad4b401d20aa0b6626880a7c3a8ed53a9022e0f938",
+    "rrf_weight": 0.25,
+    "protect_top_n": 1,
+    "within_formula": true
+  }
+}

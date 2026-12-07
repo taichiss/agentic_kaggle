@@ -14,10 +14,24 @@
 - `competition.toml`: 公式仕様と未確認項目
 - `docs/overview/`, `docs/discussion/`, `docs/kernel/`: 出典別の調査記録
 - `strategy/`: 現在方針、TODO、実験台帳
+
+実験台帳の更新後は、リポジトリルートで次を実行する。
+
+```bash
+uv run python competitions/enveda-casmi26-molecule-id-mass-spectra/src/experiment_history.py build
+uv run python competitions/enveda-casmi26-molecule-id-mass-spectra/src/experiment_history.py check
+```
+
+生成される [実験グラフ](strategy/experiment-graph.md) と
+[機械可読版](strategy/experiment-graph.json) はGitHubで追跡する。
+新規実験の親子関係は `strategy/experiment-provenance.jsonl` に根拠とともに
+追加する。CVの比較先は派生元と区別する。
 - `configs/`, `src/`, `tests/`, `evals/`, `notebooks/`: 設定、コード、検証、探索
 - `data/`, `artifacts/`, `submissions/`: ローカルデータと生成物。Git 管理外
 - [DiscussionのOKF索引](knowledge/20261027-initial/index.md)と[取得・更新手順](docs/discussion/okf-sync.md)
 - [スペクトル・分子構造のEDAアプリ](eda/README.md)
+- [正解と誤候補の構造比較アプリ（公開版）](https://casmi-structure-viewer.taichisss.chatgpt.site)では、外部80分子の0.492親モデルの候補と実測スペクトルを比較できます。[ローカル版](data/derived/structure-viewer-0492/index.html)と[生成スクリプト](src/dashboard/build_structure_viewer_data.py)もあります。
+  ピークを選ぶと、誤候補の参照実測またはGLACIER予測との質量差・強度差と、B/C表が支持する部分構造を確認できます。比較用のピーク列は[実測参照の照合](src/dashboard/build_candidate_reference_spectra.py)と[予測スペクトルの生成](src/dashboard/build_candidate_predictions.py)で再生成できます。
 
 ## 最初の作業
 

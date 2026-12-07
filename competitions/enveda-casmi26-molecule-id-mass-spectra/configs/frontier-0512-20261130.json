@@ -1,0 +1,45 @@
+{
+  "experiment_id": "EXP-20261130-frontier-0512",
+  "seed": 0,
+  "owner": "suzukitaichi",
+  "slots": [
+    "control",
+    "aprior_isomer",
+    "vt_nb",
+    "tri_isomer",
+    "ps_multiadduct"
+  ],
+  "aprior": {
+    "lam": 0.5,
+    "gamma": 1.5,
+    "protect_lib": 0.85,
+    "max_challenger_rank": 3,
+    "min_ll_gap": 2.0
+  },
+  "tri": {
+    "min_ice_margin": 0.05,
+    "min_gl_margin": 0.05,
+    "min_fr_margin": 0.05,
+    "min_dual_ice_margin": 0.1,
+    "min_dual_fr_margin": 0.1,
+    "min_fr_only_margin": 0.25
+  },
+  "ps": {
+    "entropy_weight": 1,
+    "ps_gate": 0.75
+  },
+  "validation": {
+    "n_train": 60000,
+    "trees": 300,
+    "decoys_per_query": 5,
+    "min_ll_gaps": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ]
+  },
+  "calibration_status": "exploratory NP diagnostic; independent confirmation pending",
+  "provenance_status": "third-party assets; individual training provenance and Discussion 762314 compliance unverified; not a clean-room submission"
+}
